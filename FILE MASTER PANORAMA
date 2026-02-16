@@ -1,0 +1,15 @@
+FILE MASTER PANORAMA 
+
+
+USE VERSION : 
+panorama-2.18.3.zip
+
+LINK APPS : 
+https://github.com/rammpeter/panorama/archive/refs/tags/v2.18.3.zip
+
+TUTORIAL :
+https://github.com/rammpeter/panorama
+
+
+REFER TO SQL : 
+path panorama.sql
